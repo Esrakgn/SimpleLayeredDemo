@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SimpleLayeredDemo.Entities/SimpleLayeredDemo.Entities.csproj" />
+  <Project Path="SimpleLayeredDemo.Repositories/SimpleLayeredDemo.Repositories.csproj" />
+  <Project Path="SimpleLayeredDemo.Services/SimpleLayeredDemo.Services.csproj" />
+  <Project Path="SimpleLayeredDemo.WebAPI/SimpleLayeredDemo.WebAPI.csproj" />
+</Solution>
